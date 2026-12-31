@@ -1,0 +1,13 @@
+.env
+venv/
+inbox/
+backups/
+archive.jsonl
+seen_ids.txt
+sync_state.json
+wiki_state.json
+bridge.log
+bridge.lock
+heartbeat
+__pycache__/
+SHARED_MEMORY.md
